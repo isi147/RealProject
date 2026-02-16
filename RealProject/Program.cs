@@ -52,8 +52,40 @@ StudentService studentService = new StudentService(unitOfWork);
 //{
 //    Console.WriteLine($"Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, GroupId: {student.GroupId}");
 //}
-var sttudents = studentService.StudentInfoDtos();
-foreach (var student in sttudents)
-{
-    Console.WriteLine($"Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, GroupName: {student.GroupName}");
-}
+//var sttudents = studentService.StudentInfoDtos();
+//foreach (var student in sttudents)
+//{
+//    Console.WriteLine($"Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, GroupName: {student.GroupName}");
+//}
+
+
+//var teacher1 = new Teacher
+//{
+//    Name = "Ismayil",
+//    Surname = "Seyidmemmedli",
+//    GroupId = 1
+//};
+//var teacher2 = new Teacher
+//{
+//    Name = "Nurlan",
+//    Surname = "Wirinov",
+//    GroupId = 1
+//};
+
+//TeacherService teacherService = new TeacherService(unitOfWork);
+//teacherService.Create(teacher1);
+//teacherService.Create(teacher2);
+
+
+//var teachers = teacherService.GetAllTeacherWithGroupNameViewModels();
+//foreach (var teacher in teachers)
+//{
+//    Console.WriteLine($"Id: {teacher.Id}, Name: {teacher.Name}, Surname: {teacher.Surname}, GroupName: {teacher.GroupName}");
+//}
+
+
+//var studentsByTeacherId = studentService.GetStudentsByTeacherId(1);
+//foreach (var student in studentsByTeacherId)
+//{
+//    Console.WriteLine($"Id: {student.Id}, Name: {student.Name}, Surname: {student.Surname}, GroupId: {student.GroupId}");
+//}                                                                                     

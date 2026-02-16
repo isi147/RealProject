@@ -14,6 +14,7 @@ public class UnitOfWork : IUnitOfWork
 
     public IGroupRepository GroupRepository => new GroupRepository(_context);
     public IStudentRepository StudentRepository => new StudentRepository(_context);
+    public ITeacherRepository TeacherRepository => new TeacherRepository(_context);
 
     public int SaveChange()
     {

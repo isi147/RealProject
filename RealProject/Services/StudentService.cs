@@ -57,4 +57,8 @@ public class StudentService : IBaseService<Student>
         var students = _unitOfWork.StudentRepository.GetAllStudentWithGroupName();
         return students;
     }
+    public List<Student> GetStudentsByTeacherId(int teacherId)
+    {
+        return _unitOfWork.StudentRepository.GetStudentsByTeacherId(teacherId);
+    }
 }

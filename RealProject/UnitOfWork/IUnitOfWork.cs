@@ -7,6 +7,6 @@ public interface IUnitOfWork
 {
     IGroupRepository GroupRepository { get; }
     IStudentRepository StudentRepository { get; }
-    //ITeacherRepository TeacherRepository { get; }
+    ITeacherRepository TeacherRepository { get; }
     int SaveChange();
 }
